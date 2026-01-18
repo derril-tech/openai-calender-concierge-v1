@@ -2,8 +2,6 @@
 **Powered by OpenAI GPT-4.1 + Google Calendar API**
 
 
-🌐 **[View Live Application](https://openai-calender-concierge.vercel.app/)**
-
 > **End the email scheduling chaos. Paste your email thread, watch AI draft a polite reply with smart meeting time proposals—all while respecting your calendar.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -256,9 +254,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-
-[Live Demo](https://openai-calender-concierge.vercel.app/) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
